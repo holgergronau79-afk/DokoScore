@@ -1,2 +1,2 @@
-DokoScore 0.9-dev42 – interne PWA-Vorbereitung
+DokoScore 0.9-dev41 – interne PWA-Vorbereitung
 Alle Dateien gemeinsam in einem eigenen HTTPS-Verzeichnis bereitstellen. Aufruf index.html. Offline erst nach erfolgreicher Service-Worker-Installation. Updates werden nach Schließen aller alten App-Fenster aktiviert. Daten bleiben im selben Browserprofil und Origin; beim Wechsel von lokaler HTML-Datei zu HTTPS externe JSON-Sicherung importieren. Nicht produktiv verwenden: Browser-, Migrations- und Gerätetests offen.
